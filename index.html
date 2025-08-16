@@ -3,116 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Logisti-K Freight Innovation Day - A logistics event showcasing technology and services.">
   <title>Logisti-K Freight Innovation Day</title>
-  <style>
-    * {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #ffffff;
-    }
-
-    nav {
-      background-color: #c9301f;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 10px 40px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-weight: bold;
-    }
-
-    .hero {
-      background-image: url('Chancay.jpg'); /* Asegúrate que el archivo exista y esté bien escrito */
-      background-size: cover;
-      background-position: center;
-      height: 400px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      color: white;
-    }
-
-    .hero-overlay {
-      background-color: rgba(0, 0, 0, 0.5);
-      padding: 30px 50px;
-      text-align: center;
-      border-radius: 10px;
-    }
-
-    .hero h1 {
-      font-size: 3rem;
-      margin: 0;
-      color: #f44336;
-    }
-
-    .hero h2 {
-      font-size: 2rem;
-      margin: 0;
-      color: #eeeeee;
-    }
-
-    .container {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 40px;
-    }
-
-    .card {
-      background: #f4f4f4;
-      padding: 25px;
-      margin: 20px;
-      width: 80%;
-      max-width: 700px;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    }
-
-    .button {
-      background-color: #c9301f;
-      color: white;
-      padding: 10px 20px;
-      border: none;
-      text-decoration: none;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-
-    img {
-      width: 100%;
-      border-radius: 5px;
-    }
-
-    form input,
-    form button {
-      width: 100%;
-      padding: 10px;
-      margin-top: 10px;
-      margin-bottom: 15px;
-      font-size: 1rem;
-    }
-
-    footer {
-      background-color: #c9301f;
-      color: white;
-      text-align: center;
-      padding: 20px;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -154,10 +47,6 @@
         Our mission is to provide unique and efficient solutions to manufacturers and courier agencies,
         focusing on offering integrated logistics services. With a commitment to excellence and customer satisfaction,
         we ensure seamless logistics and timely deliveries for all your shipping needs.
-
-        We’re not just freight forwarders—we’re your logistics partners. From port to warehouse, from paperwork to the
-        final mile, our team ensures your cargo moves seamlessly, safely, and on time. We pride ourselves on industry
-        knowledge, responsiveness, and a customer-first approach.
       </p>
     </div>
 
@@ -193,6 +82,20 @@
   <footer>
     <p>Logisti-k Freight Services — Miami FL | Peru | All Rights Reserved</p>
   </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    });
+
+    document.querySelectorAll('.card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
 
 </body>
 </html>
